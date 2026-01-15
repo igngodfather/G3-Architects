@@ -1,9 +1,57 @@
 @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
 
-.work-sans-font {
+.work-sans-font{
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight:400;
   font-style: normal;
+}
+/* ---Color Section--- */
+.dark-01{
+  color: #131313;
+}
+.dark-02{
+  color: #424242;
+}
+.dark-03{
+  color: #727272;
+}
+.bg-bcolor{
+  background-color: rgba(255, 144, 14, 0.1);
+}
+
+
+
+
+/* ---Shared Class--- */
+.Display-Flex{
+  display: flex;
+}
+
+
+/* ---Main Design--- */
+
+
+
+
+/* NAVBAR DESIGN */
+
+.navbar{
+  justify-content: space-between;
+}
+.nav-item{
+  list-style: none;
+  margin-right: 30px;
+}
+
+.nav-link{
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar, .banner{
+  max-width: 1440px;
+  margin: 0 auto;
+  align-items: center;
 }
